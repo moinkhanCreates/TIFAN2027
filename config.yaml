@@ -1,0 +1,14 @@
+# All values are ASSUMPTIONS until measured on your hardware.
+guard_mm: 50          # half-width of crop keep-out zone
+margin_mm: 15         # extra error margin
+t_in_ms: 70           # tool entry time
+t_out_ms: 70          # tool retract time
+dwell_ms: 5           # minimum useful time in row before bothering to enter
+v_min_mm_s: 100
+v_max_mm_s: 750       # 2.7 km/h
+frame_timeout_ms: 300
+heartbeat_timeout_ms: 100
+cam_near_mm: 250      # visible ground strip, distance AHEAD of tool
+cam_far_mm: 550
+merge_mm: 60          # detections closer than this = same stem
+min_conf: 0.35        # kept low: a false crop costs less than a missed one

@@ -1,0 +1,6 @@
+numpy
+opencv-python
+onnxruntime
+PyYAML
+pytest
+# training/runtime (not installed or run during development): ultralytics
